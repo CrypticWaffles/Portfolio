@@ -15,7 +15,7 @@ export const projects = [
       "A full-stack job-application tracker with a five-stage drag-and-drop Kanban board. Signs in with Google OAuth via Passport.js and JWT, with every query scoped to the signed-in user. Includes CSV import/export and a metrics dashboard built on SQL aggregations. Deployed with a no-login demo mode; I use it to track about 60 of my own applications. Covered by 16 API tests with Vitest and Supertest, run with lint on every push through GitHub Actions.",
     tech: ["React", "Vite", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Google OAuth", "JWT", "Vitest", "GitHub Actions"],
     github: "https://github.com/CrypticWaffles/Pipeline",
-    demo: "https://pipeline-nu-ecru.vercel.app",
+    demo: "https://pipeline.milesgriffith.dev",
     image: "/images/pipeline.png",
   },
   {
