@@ -2,7 +2,7 @@ import { skills } from '../data';
 
 export default function Skills() {
   return (
-    <section id="skills" className="section section-alt">
+    <section id="skills" className="section">
       <div className="container">
         <h2 className="section-label">Skills</h2>
         <div className="skills-grid">

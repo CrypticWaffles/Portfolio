@@ -12,11 +12,17 @@ export const projects = [
   {
     title: "Pipeline",
     description:
-      "A full-stack job-application tracker with a five-stage drag-and-drop Kanban board. Signs in with Google OAuth via Passport.js and JWT, with every query scoped to the signed-in user. Includes CSV import/export and a metrics dashboard built on SQL aggregations. Deployed with a no-login demo mode; I use it to track about 60 of my own applications. Covered by 16 API tests with Vitest and Supertest, run with lint on every push through GitHub Actions.",
+      "A full-stack job-application tracker with a five-stage drag-and-drop Kanban board. I use it to track about 60 of my own applications, and the demo needs no login.",
+    highlights: [
+      "Google OAuth sign-in via Passport.js and JWT, with every query scoped to the signed-in user",
+      "Metrics dashboard built on SQL aggregations, plus CSV import/export",
+      "43 automated tests across the React client and Express API, run with lint in GitHub Actions CI",
+    ],
+    featured: true,
     tech: ["React", "Vite", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Google OAuth", "JWT", "Vitest", "GitHub Actions"],
     github: "https://github.com/CrypticWaffles/Pipeline",
     demo: "https://pipeline.milesgriffith.dev",
-    image: "/images/pipeline.png",
+    image: "/images/pipeline2.png",
   },
   {
     title: "Hospital Management System",
@@ -34,6 +40,7 @@ export const projects = [
     tech: ["Sails.js", "Node.js", "EJS", "Bootstrap"],
     github: "https://github.com/CrypticWaffles/E-Voter",
     demo: "https://e-voter-5tp3.onrender.com",
+    demoNote: "Demo may take up to 30 seconds to wake up",
     image: "/images/evoter.png",
   },
   {
@@ -53,8 +60,8 @@ export const skills = {
     familiar: ["TypeScript", "Python"],
   },
   Frameworks: {
-    proficient: ["React", "Node.js", "Express", "ASP.NET Core", ".NET", "SignalR", "Tailwind CSS", "Bootstrap"],
-    familiar: ["Sails.js"],
+    proficient: ["React", "Node.js", "Express", "ASP.NET Core", ".NET", "SignalR", "Sails.js", "Tailwind CSS", "Bootstrap"],
+    familiar: [],
   },
   "Databases & Cloud": {
     proficient: ["PostgreSQL", "SQL Server", "MongoDB", "SQLite"],
@@ -84,8 +91,8 @@ export const education = [
   {
     school: "Bellevue College",
     degree: "Bachelor of Applied Science in Software Development",
-    dates: "Expected December 2026",
-    notes: "GPA: 3.72 · Relevant coursework: Data Structures & Algorithms, Software Testing, Application Architecture, Advanced Web Development",
+    dates: "Completed December 2026",
+    notes: "Degree conferral pending · GPA: 3.72 · Relevant coursework: Data Structures & Algorithms, Software Testing, Application Architecture, Advanced Web Development",
   },
   {
     school: "Bellevue College",

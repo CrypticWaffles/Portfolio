@@ -12,7 +12,7 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    const ids = ['about', 'skills', 'projects', 'experience', 'contact'];
+    const ids = ['about', 'projects', 'skills', 'experience', 'contact'];
     const observer = new IntersectionObserver(
       entries => {
         entries.forEach(entry => {
@@ -28,13 +28,13 @@ export default function Navbar() {
     return () => observer.disconnect();
   }, []);
 
-  const links = ['About', 'Skills', 'Projects', 'Experience', 'Contact'];
+  const links = ['About', 'Projects', 'Skills', 'Experience', 'Contact'];
 
   return (
     <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
       <div className="navbar-inner">
         <a href="#hero" className="navbar-logo">MG</a>
-        <ul className={`navbar-links${menuOpen ? ' open' : ''}`}>
+        <ul id="navbar-links" className={`navbar-links${menuOpen ? ' open' : ''}`}>
           {links.map(link => (
             <li key={link}>
               <a
@@ -58,9 +58,12 @@ export default function Navbar() {
           </li>
         </ul>
         <button
+          type="button"
           className={`hamburger${menuOpen ? ' open' : ''}`}
           onClick={() => setMenuOpen(v => !v)}
           aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          aria-controls="navbar-links"
         >
           <span />
           <span />

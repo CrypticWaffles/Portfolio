@@ -12,12 +12,15 @@ function ExternalIcon() {
 
 export default function Projects() {
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section section-alt">
       <div className="container">
         <h2 className="section-label">Projects</h2>
         <div className="projects-grid">
           {projects.map(project => (
-            <article key={project.title} className="project-card">
+            <article
+              key={project.title}
+              className={`project-card${project.featured ? ' project-card--featured' : ''}`}
+            >
               {project.image && (
                 <div className="project-img-wrap">
                   <img src={project.image} alt={`${project.title} screenshot`} className="project-img" />
@@ -31,6 +34,11 @@ export default function Projects() {
                   )}
                 </div>
                 <p className="project-description">{project.description}</p>
+                {project.highlights && (
+                  <ul className="project-highlights">
+                    {project.highlights.map(h => <li key={h}>{h}</li>)}
+                  </ul>
+                )}
               </div>
               <div className="project-bottom">
                 <div className="project-tech">
@@ -70,6 +78,9 @@ export default function Projects() {
                     </a>
                   )}
                 </div>
+                {project.demoNote && (
+                  <p className="project-note">{project.demoNote}</p>
+                )}
               </div>
             </article>
           ))}

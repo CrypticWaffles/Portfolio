@@ -37,8 +37,8 @@ export default function App() {
         <Hero />
         <Currently />
         <About />
-        <Skills />
         <Projects />
+        <Skills />
         <Experience />
         <Contact />
       </main>
